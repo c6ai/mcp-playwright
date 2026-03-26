@@ -24,8 +24,8 @@
     "url": "https://github.com/executeautomation/mcp-playwright.git"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.0.3",
-    "playwright": "1.49.1",
+    "@modelcontextprotocol/sdk": "1.26.0",
+    "playwright": "1.55.1",
     "@playwright/browser-chromium": "1.49.1"
   },
   "keywords": ["playwright", "automation", "AI", "Claude MCP"],
